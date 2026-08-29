@@ -1,0 +1,24 @@
+# VS Code
+.vscode/
+
+# 壓縮檔
+*.zip
+*.rar
+*.7z
+
+# C / C++ 編譯檔
+*.o
+*.obj
+*.exe
+*.out
+
+# Python
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+#pdf
+*.pdf

@@ -1,0 +1,32 @@
+Run 1: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 2: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 3: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 4: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 5: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 6: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 7: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 8: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 9: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 10: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 11: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 12: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 13: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 14: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 15: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 16: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 17: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 18: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 19: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 20: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 21: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 22: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 23: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 24: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 25: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 26: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 27: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 28: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 29: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Run 30: Max Profit = 13549094, Selection: 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 
+Best Max Profit in Runs: 13549094
+Average Max Profit: 13549094.00
